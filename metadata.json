@@ -1,0 +1,6 @@
+{
+  "name": "MangaVoice Studio — 4言語台本・音声制作スタジオ",
+  "description": "確定済みの4言語スプレッドシート台本（JP/EN/KO/FR）から、キャラクター別AI音声（WAV）、自動無音分割、仮タイムラインSRT字幕、全4ヶ国語対照台本を一括制作するYouTube漫画アニメ向け制作スタジオ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
